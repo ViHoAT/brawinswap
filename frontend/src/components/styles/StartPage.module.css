@@ -1,0 +1,44 @@
+.centerCard {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 1.25rem;
+    background: #F1F1F1;
+    box-shadow: 0 4px 10px 3px rgba(0, 0, 0, 0.25);
+    padding: 3rem;
+    gap: 1rem;
+}
+
+.group {
+    display: flex;
+    gap: 2rem;
+
+}
+
+.group button {
+    font-size: 1.5rem;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    border-radius: 500px;
+    border: 2px solid #49D39C;
+    background: #52EDAF;
+    color: rgba(40, 40, 40, 1);
+    padding: 0.5rem 2.5rem;
+}
+
+.centerCard h1 {
+    font-size: 5.5rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin: 0;
+}
+
+.bodyStyle {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}

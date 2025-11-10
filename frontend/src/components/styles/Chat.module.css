@@ -1,0 +1,187 @@
+/*.chatContainer {*/
+/*    display: flex;*/
+/*    flex-direction: column;*/
+/*    height: 90vh;*/
+/*    max-width: 800px;*/
+/*    border: 1px solid #ddd;*/
+/*    border-radius: 1rem;*/
+/*    overflow: hidden;*/
+/*    background: #fff;*/
+/*}*/
+
+.chatContainer {
+    display: flex;
+    flex-direction: column;
+    background-color: #ffffff;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 12px;
+    transition: box-shadow 0.2s ease;
+    border: 1px solid #ddd;
+    height: 80%;
+
+}
+
+
+.messages {
+    flex: 1;
+    padding: 1rem;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    background-color: white;
+    border-radius: 2rem;
+}
+
+.message {
+    max-width: 60%;
+    padding: 0.75rem 1rem;
+    border-radius: 1rem;
+    background-color: #a3f7c1;
+    font-size: 1rem;
+    line-height: 1.4;
+    word-wrap: break-word;
+}
+
+.sent {
+    align-self: flex-end;
+    border-bottom-right-radius: 0;
+}
+
+.received {
+    align-self: flex-start;
+    border-bottom-left-radius: 0;
+}
+
+.inputContainer {
+    display: flex;
+    padding: 1rem;
+    border-top: 1px solid #ddd;
+    background: #fafafa;
+}
+
+.inputBox {
+    flex: 1;
+    padding: 0.75rem 1rem;
+    border-radius: 2rem;
+    border: 1px solid #ccc;
+    outline: none;
+    font-size: 1rem;
+}
+
+.sendButton {
+    margin-left: 1rem;
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 2rem;
+    background-color: #87f4c8;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.sendButton:hover {
+    background-color: #b0e0e6;
+}
+
+.mainPanel {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    border-radius: 16px;
+    width: 100%;
+    height: 100vh;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 3fr 1.2fr; /* left : right */
+    gap: 32px;
+    width: 100%;
+}
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    right: 0;
+    height: 100vh;
+    width: 20rem; /* Set based on your design’s white box */
+    overflow-y: auto;
+    background-color: #f4f6f8;
+    padding: 16px;
+    border-left: 2px solid #ccc;
+    box-shadow: -4px 0 10px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    z-index: 10;
+}
+
+
+.sidebarCard {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+    padding: 12px;
+    margin-bottom: 12px;
+}
+
+.sessionRow {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    font-size: 14px;
+}
+
+.skillIcon {
+    width: 100px;
+    object-fit: contain;
+}
+
+.sessionButtons {
+    display: flex;
+    gap: 1rem;
+}
+
+.sessionLink {
+    text-decoration: none;
+    color: inherit;
+    display: block; /* makes the link cover the whole card */
+}
+
+.sessionLink:hover .sessionCard {
+    transform: scale(1.01);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.sessionCard {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+    padding: 12px;
+    margin-bottom: 12px;
+    transition: box-shadow 0.2s ease;
+}
+
+.mainPanel {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding: 24px;
+    border-radius: 16px;
+    width: 100%;
+    height: 100vh;
+}
+
+.chats {
+    display: flex;
+    gap: 1rem;
+}
+
+.bodyStyle {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    height: 100vh;
+}

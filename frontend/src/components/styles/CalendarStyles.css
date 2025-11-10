@@ -1,0 +1,68 @@
+/* Container */
+.react-calendar {
+    border: none;
+    border-radius: 16px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+    padding: 16px;
+    background-color: white;
+    font-family: 'Inter', sans-serif;
+    width: 66%;
+}
+
+/* Navigation (month/year and arrows) */
+.react-calendar__navigation {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 16px;
+
+}
+
+.react-calendar__navigation button {
+    background: none;
+    border: none;
+    font-weight: 600;
+    font-size: 1.5rem;
+    color: #333;
+    padding: 1rem;
+}
+
+.react-calendar__navigation button:disabled {
+    color: #ccc;
+}
+
+/* Tile (each day) */
+.react-calendar__tile {
+    border-radius: 8px;
+    padding: 16px 2px;
+    background: none;
+    color: #333;
+    font-weight: 500;
+    border-width: thin;
+}
+
+.react-calendar__tile--now {
+    background: #e0f7fa;
+    color: #00796b;
+    font-weight: bold;
+    border-radius: 8px;
+}
+
+.react-calendar__tile--active {
+    background: #aaf0d1;
+    color: #004d40;
+    border-radius: 8px;
+}
+
+/* Hover effect */
+.react-calendar__tile:hover {
+    background: #f0f0f0;
+}
+
+/* Weekday labels (Mon, Tue, ...) */
+.react-calendar__month-view__weekdays {
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    color: rgb(40, 40, 40);
+    margin-bottom: 8px;
+}

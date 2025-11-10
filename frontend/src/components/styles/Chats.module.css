@@ -1,0 +1,105 @@
+.container {
+    display: grid;
+    grid-template-columns: 3fr 1.2fr; /* left : right */
+    gap: 32px;
+    width: 100%;
+}
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    right: 0;
+    height: 100vh;
+    width: 20rem; /* Set based on your design’s white box */
+    overflow-y: auto;
+    background-color: #f4f6f8;
+    padding: 16px;
+    border-left: 2px solid #ccc;
+    box-shadow: -4px 0 10px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    z-index: 10;
+}
+
+
+.sidebarCard {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+    padding: 12px;
+    margin-bottom: 12px;
+}
+
+.sessionRow {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    font-size: 14px;
+}
+
+.skillIcon {
+    width: 100px;
+    object-fit: contain;
+}
+
+.sessionButtons {
+    display: flex;
+    gap: 1rem;
+}
+
+.sessionLink {
+    text-decoration: none;
+    color: inherit;
+    display: block; /* makes the link cover the whole card */
+}
+
+.sessionLink:hover .sessionCard {
+    transform: scale(1.01);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.sessionCard {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+    padding: 12px;
+    margin-bottom: 12px;
+    transition: box-shadow 0.2s ease;
+}
+
+.mainPanel {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    border-radius: 16px;
+    padding: 24px;
+    width: 100%;
+    min-height: 80vh;
+}
+
+.chatContainer {
+    display: flex;
+    flex-direction: column;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+    padding: 12px;
+    margin-bottom: 12px;
+    transition: box-shadow 0.2s ease;
+    height: 100%;
+}
+
+.chats {
+    display: flex;
+    gap: 1rem;
+}
+
+.bodyStyle {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    height: 100vh;
+}

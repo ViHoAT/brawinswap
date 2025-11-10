@@ -1,0 +1,58 @@
+.centerCard {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 1.25rem;
+    background: #F1F1F1;
+    box-shadow: 0 4px 10px 3px rgba(0, 0, 0, 0.25);
+    padding: 3rem;
+    gap: 1rem;
+    width: 25rem;
+}
+
+.group {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: 1rem;
+}
+
+.group label {
+    margin-left: .5rem;
+}
+
+
+.group input, .group textarea {
+    border-radius: 0.625rem;
+    background: #F0F0F0;
+    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+    display: flex;
+    padding: 0.625rem 0.5rem;
+    align-items: center;
+    gap: 0.625rem;
+    align-self: stretch;
+    color: rgba(40, 40, 40, 1);
+    border-style: none;
+}
+
+.group button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.625rem;
+    align-self: stretch;
+    border-radius: 0.625rem;
+    background: #87F4C8;
+    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+    color: #000;
+    padding: 0.5rem;
+    border-style: none;
+}
+
+.bodyStyle {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
